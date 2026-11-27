@@ -139,6 +139,11 @@ const skillSchema = z.strictObject({
   keywords: stringListSchema.optional(),
 })
 
+const projectVideoSchema = z.strictObject({
+  url: assetSchema,
+  title: z.string().min(1).optional(),
+})
+
 const projectSchema = z.strictObject({
   name: z.string(),
   description: z.string(),
@@ -146,6 +151,8 @@ const projectSchema = z.strictObject({
   highlights: stringListSchema.optional(),
   url: linkSchema,
   github: linkSchema,
+  video: optionalAssetSchema,
+  videos: z.array(projectVideoSchema).default([]),
   image: z
     .strictObject({
       url: assetSchema,

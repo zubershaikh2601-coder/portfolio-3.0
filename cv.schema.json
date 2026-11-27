@@ -67,7 +67,7 @@
               "maximum": 10000
             },
             "label": {
-              "default": "Constructa",
+              "default": "Portfolio",
               "type": "string",
               "minLength": 1,
               "maxLength": 40
@@ -116,7 +116,7 @@
               "minLength": 1
             },
             "imageAlt": {
-              "default": "Constructa - a constructivist portfolio theme for Astro",
+              "default": "Portfolio preview",
               "type": "string"
             },
             "twitterHandle": {
@@ -848,6 +848,27 @@
           "description": "Interface copy: case.previousLabel. Keep any {placeholder} tokens intact.",
           "examples": [
             "Previous case: {name}"
+          ]
+        },
+        "case.reel": {
+          "type": "string",
+          "description": "Interface copy: case.reel. Keep any {placeholder} tokens intact.",
+          "examples": [
+            "Reel"
+          ]
+        },
+        "case.reels": {
+          "type": "string",
+          "description": "Interface copy: case.reels. Keep any {placeholder} tokens intact.",
+          "examples": [
+            "Reels"
+          ]
+        },
+        "case.selectReel": {
+          "type": "string",
+          "description": "Interface copy: case.selectReel. Keep any {placeholder} tokens intact.",
+          "examples": [
+            "Select reel {number}"
           ]
         },
         "common.archive": {
@@ -1953,7 +1974,7 @@
           "type": "string",
           "description": "Interface copy: poster.alt. Keep any {placeholder} tokens intact.",
           "examples": [
-            "{name} · constructivist poster, seed {seed}"
+            "{name} · portfolio poster, seed {seed}"
           ]
         },
         "poster.closeLabel": {
@@ -2093,7 +2114,7 @@
           "type": "string",
           "description": "Interface copy: poster.sheetTitle. Keep any {placeholder} tokens intact.",
           "examples": [
-            "Constructivist dossier · 1200 × 1600"
+            "Portfolio dossier · 1200 × 1600"
           ]
         },
         "poster.svgFailed": {
@@ -2275,14 +2296,14 @@
           "type": "string",
           "description": "Interface copy: site.themeCredit. Keep any {placeholder} tokens intact.",
           "examples": [
-            "Built with Constructa"
+            "Zuber Shaikh"
           ]
         },
         "site.themeDescription": {
           "type": "string",
           "description": "Interface copy: site.themeDescription. Keep any {placeholder} tokens intact.",
           "examples": [
-            "A constructivist Astro theme. One file. Entirely yours."
+            "Motion Graphic Designer and 3D Artist portfolio."
           ]
         },
         "skills.all": {
@@ -3257,6 +3278,40 @@
                 "maxLength": 0
               }
             ]
+          },
+          "video": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 0
+              }
+            ]
+          },
+          "videos": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "url"
+              ],
+              "additionalProperties": false
+            }
           },
           "image": {
             "type": "object",

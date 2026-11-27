@@ -20,7 +20,7 @@ are not changing.
 | `ui` | Flat string overrides for interface and component copy. |
 | `basics` | Profile, contact links, portrait, default palette, and biography. |
 | `work` | Experience records, dates, responsibilities, achievements, and tools. |
-| `projects` | Work titles, descriptions, images, highlights, live URLs, and source URLs. |
+| `projects` | Work titles, descriptions, images, video reels, highlights, live URLs, and source URLs. |
 | `education`, `certificates` | Education and certification records. |
 | `skills` | Names, categories, proficiency labels, and icons. |
 | `images` | Gallery introduction and images with alternative text and captions. |
@@ -284,8 +284,11 @@ does not require a session or hotlink-referrer exception.
 
 Use meaningful gallery alternative text and captions. Project `image.dark` can
 provide a separate dark-theme preview. `position: "container"` preserves a
-framed screenshot; `"background"` uses a cover-style treatment. The demo graphics
-are original SVG examples, not proof of real client work.
+framed screenshot; `"background"` uses a cover-style treatment. Projects also
+accept optional `video` and `videos` (`{ url, title? }`) entries to play reels
+inline inside the case-file dialog while keeping the project card image for
+lightbox inspection. The demo graphics are original SVG examples, not proof of
+real client work.
 
 Image output follows Astro's source-format inference. Local and remote SVGs
 remain SVGs; supported raster sources use the default WebP output. The theme

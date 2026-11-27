@@ -178,7 +178,7 @@ export const siteSchema = z.object({
     enabled: z.boolean().default(true),
     minimumDuration: z.number().int().min(0).max(3000).default(1800),
     maxWait: z.number().int().min(1000).max(10000).default(6000),
-    label: z.string().min(1).max(40).default('Constructa'),
+    label: z.string().min(1).max(40).default('Portfolio'),
     colors: z.array(z.string().regex(/^#(?:[\da-f]{3}|[\da-f]{6})$/i, 'Use a hexadecimal color')).min(3).max(6).default([
       '#f03a17',
       '#1d4ed8',
@@ -192,7 +192,7 @@ export const siteSchema = z.object({
     description: z.string().default(''),
     keywords: z.array(z.string()).default([]),
     image: assetSchema.default('/og.png'),
-    imageAlt: z.string().default('Constructa - a constructivist portfolio theme for Astro'),
+    imageAlt: z.string().default('Portfolio preview'),
     twitterHandle: z.string().default(''),
     noIndex: z.boolean().default(false),
   }).strict().prefault({}),

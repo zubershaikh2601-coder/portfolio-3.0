@@ -253,7 +253,8 @@
         }
 
         .education__span {
-          display: none;
+          font-size: 0.68rem;
+          line-height: 1.4;
         }
 
         .education__aside {

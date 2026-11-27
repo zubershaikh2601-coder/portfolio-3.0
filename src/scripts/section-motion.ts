@@ -1,5 +1,6 @@
 // @env browser
 import { gsap } from 'gsap'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 export function initReveals(main: HTMLElement): void {
   for (const element of main.querySelectorAll<HTMLElement>('[data-scroll], [data-reveal]')) {
@@ -26,20 +27,39 @@ export function initReveals(main: HTMLElement): void {
     })
   }
 
-  for (const title of main.querySelectorAll<HTMLElement>('[data-title]')) {
-    gsap.fromTo(title.querySelectorAll('.char'), { yPercent: 108, rotation: 3 }, {
+  const titleTriggers: ScrollTrigger[] = []
+  const revealTitle = (title: HTMLElement) => {
+    if (title.classList.contains('is-in'))
+      return
+    title.classList.add('is-in')
+    gsap.fromTo(title.querySelectorAll('.char'), { yPercent: 52, opacity: 0 }, {
       yPercent: 0,
-      rotation: 0,
-      stagger: 0.035,
+      opacity: 1,
+      duration: 0.55,
+      stagger: 0.025,
       ease: 'power3.out',
-      scrollTrigger: {
-        trigger: title,
-        start: 'top 94%',
-        end: 'top 68%',
-        scrub: 0.65,
-      },
+      clearProps: 'transform,opacity',
     })
   }
+  const syncVisibleTitles = () => {
+    const cutoff = window.innerHeight * 0.96
+    for (const title of main.querySelectorAll<HTMLElement>('[data-title]:not(.is-in)')) {
+      if (title.getBoundingClientRect().top <= cutoff)
+        revealTitle(title)
+    }
+  }
+  for (const title of main.querySelectorAll<HTMLElement>('[data-title]')) {
+    titleTriggers.push(ScrollTrigger.create({
+      trigger: title,
+      start: 'top 96%',
+      once: true,
+      onEnter: () => revealTitle(title),
+      onEnterBack: () => revealTitle(title),
+    }))
+  }
+  syncVisibleTitles()
+  ScrollTrigger.addEventListener('refresh', syncVisibleTitles)
+  void titleTriggers
 
   for (const section of main.querySelectorAll<HTMLElement>('[data-scroll-section]')) {
     const watermark = section.querySelector('[data-section-watermark]')

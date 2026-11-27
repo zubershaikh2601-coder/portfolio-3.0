@@ -138,30 +138,40 @@
 }
 
 .topbar__select select {
-  appearance: none;
-  -webkit-appearance: none;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
   width: 5.25rem;
-  height: 100%;
-  padding: 0 1.1rem 0 0;
+  height: auto;
+  padding: 0.35rem 1.25rem 0.35rem 0.1rem;
   border: 0;
   background: transparent;
+  background-image: none;
   color: var(--fg);
   font-family: var(--font-mono);
   font-size: var(--fs-label);
   font-weight: 600;
+  line-height: 1.1;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  overflow: hidden;
+  text-overflow: ellipsis;
   cursor: pointer;
+}
+
+.topbar__select select::-ms-expand {
+  display: none;
 }
 
 .topbar__select::after {
   content: "▾";
   position: absolute;
-  right: 0.55rem;
+  right: 0.25rem;
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
-  font-size: 0.7rem;
+  font-size: 0.65rem;
+  line-height: 1;
 }
 
 .topbar__select select:focus-visible {

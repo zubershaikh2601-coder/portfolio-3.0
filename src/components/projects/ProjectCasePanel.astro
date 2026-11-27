@@ -1,10 +1,11 @@
 ---
 import type { ProjectRecord } from './types'
 import Icon from '@/components/ui/Icon.astro'
-import { text } from '@/data/site'
+import { asset, text } from '@/data/site'
 import { stripLeadingEmoji } from '@/utils/text'
 import ProjectArtwork from './ProjectArtwork.astro'
 import ProjectLinks from './ProjectLinks.astro'
+import { getProjectReels } from './reels'
 import StatusStamp from './StatusStamp.astro'
 
 interface Props {
@@ -20,6 +21,7 @@ const isLive = project.isActive !== false
 const previous = projects[(index - 1 + projects.length) % projects.length]
 const following = projects[(index + 1) % projects.length]
 const { image } = project
+const reels = getProjectReels(project)
 const url = project.url
 const repo = project.github
 ---
@@ -73,26 +75,65 @@ const repo = project.github
     </div>
 
     <figure class="case-file__figure">
-      {image
+      {reels.length > 0
         ? (
-            <div
-              class:list={[
-                'case-file__media',
-                image.position === 'container' && 'case-file__media--contain',
-              ]}
-            >
-              <ProjectArtwork image={image} name={project.name} variant="case" />
+            <div class="case-file__media case-file__media--video">
+              <video
+                class="case-file__video"
+                controls
+                playsinline
+                preload="metadata"
+                poster={image
+                  ? asset(image.url)
+                  : undefined}
+                src={reels[0]!.url}
+                data-case-video
+                aria-label={reels[0]!.title}
+              />
             </div>
           )
-        : (
-            <div class="case-file__media case-file__media--empty" aria-hidden="true">
-              <span class="mono">{text('common.noPreview')}</span>
-            </div>
-          )}
+        : image
+          ? (
+              <div
+                class:list={[
+                  'case-file__media',
+                  image.position === 'container' && 'case-file__media--contain',
+                ]}
+              >
+                <ProjectArtwork image={image} name={project.name} variant="case" />
+              </div>
+            )
+          : (
+              <div class="case-file__media case-file__media--empty" aria-hidden="true">
+                <span class="mono">{text('common.noPreview')}</span>
+              </div>
+            )}
       <figcaption class="mono case-file__caption">
         <span>{text('case.figure')} {number}</span>
-        <span>{project.name}</span>
+        <span data-case-caption>{reels[0]?.title ?? project.name}</span>
       </figcaption>
+      {reels.length > 1 && (
+        <div class="case-file__reels" role="group" aria-label={text('case.reels')}>
+          <span class="mono case-file__reels-label">{String(reels.length).padStart(2, '0')} {text('case.reels')}</span>
+          <div class="case-file__reel-list">
+            {reels.map((reel, reelIndex) => (
+              <button
+                class="case-file__reel"
+                type="button"
+                data-case-reel={reel.url}
+                data-case-reel-title={reel.title}
+                aria-pressed={reelIndex === 0
+                  ? 'true'
+                  : 'false'}
+                aria-label={text('case.selectReel').replace('{number}', String(reelIndex + 1).padStart(2, '0'))}
+              >
+                <span class="mono">{String(reelIndex + 1).padStart(2, '0')}</span>
+                <span class="case-file__reel-name">{reel.title}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
     </figure>
   </div>
 

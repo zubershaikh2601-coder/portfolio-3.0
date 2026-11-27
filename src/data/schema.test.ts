@@ -45,4 +45,23 @@ describe('cvSchema', () => {
 
     expect(result.success).toBe(false)
   })
+
+  it('accepts optional project video and videos reel entries', () => {
+    const parsed = cvSchema.parse({
+      basics: { name: 'Tester', label: 'Motion Designer' },
+      projects: [
+        {
+          name: 'Showreel',
+          description: 'Motion reel collection.',
+          video: '/media/reel.mp4',
+          videos: [
+            { url: 'https://example.com/reel-01.mp4', title: 'Reel 01' },
+          ],
+        },
+      ],
+    })
+
+    expect(parsed.projects[0]?.video).toBe('/media/reel.mp4')
+    expect(parsed.projects[0]?.videos).toHaveLength(1)
+  })
 })

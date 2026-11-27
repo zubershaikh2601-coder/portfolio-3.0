@@ -9,9 +9,9 @@ const { mode = 'solid', class: className, label } = Astro.props
 ---
 <svg class:list={['construction-mark', `construction-mark--${mode}`, className]} viewBox="0 0 240 240" fill="none" role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'} focusable="false">
   <circle class="construction-mark__orbit" cx="120" cy="120" r="102" />
-  <path class="construction-mark__body" d="M180 48H99L38 192H119L137 150H95L120 90H162L180 48Z" />
-  <path class="construction-mark__beam" d="M76 201 162 39H191L105 201H76Z" />
-  <rect class="construction-mark__point" x="180" y="150" width="27" height="27" transform="rotate(15 193.5 163.5)" />
+  <path class="construction-mark__body" d="M52 54H188L174 86H52Z M66 154H188V186H52Z" />
+  <path class="construction-mark__beam" d="M144 54H188L96 186H52Z" />
+  <rect class="construction-mark__point" x="180" y="108" width="20" height="20" transform="rotate(15 190 118)" />
   <path class="construction-mark__axes" d="M120 8V25M120 215V232M8 120H25M215 120H232" />
 </svg>
 

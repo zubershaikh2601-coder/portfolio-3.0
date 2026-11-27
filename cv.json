@@ -1,26 +1,28 @@
 {
   "$schema": "./cv.schema.json",
   "site": {
-    "url": "https://mirahikari.github.io",
-    "base": "/astro-constructivist/",
+    "url": "https://zubershaikh2601-coder.github.io",
+    "base": "/portfolio-2.0/",
     "lang": "en",
     "locale": "en_US",
-    "timeZone": "Europe/London",
+    "timeZone": "Asia/Kolkata",
     "favicon": "/favicon.svg",
     "appleTouchIcon": "/apple-touch-icon.png",
     "seo": {
-      "title": "Constructa | A Constructivist Astro Portfolio Theme",
-      "description": "An expressive, agent-friendly Astro portfolio theme. Configure content, navigation, typography, motion, palettes and SEO in one cv.json. Explore the live demo.",
+      "title": "Zuber Shaikh | Motion Graphic Designer & 3D Artist",
+      "description": "Portfolio of Zuber Shaikh, a Motion Graphic Designer, Video Editor, and 3D Artist based in Navi Mumbai. Dynamic animations, 3D visuals, typography, and AI-assisted video storytelling.",
       "keywords": [
-        "Astro theme",
-        "constructivist design",
-        "portfolio template",
-        "agent-friendly",
-        "single-file configuration",
-        "scroll-driven animation"
+        "Zuber Shaikh",
+        "Motion Graphic Designer",
+        "3D Artist",
+        "Video Editor",
+        "Adobe After Effects",
+        "Blender",
+        "Premiere Pro",
+        "AI Video"
       ],
-      "image": "/og.png",
-      "imageAlt": "Constructa: a bold constructivist Astro theme with interleaved typography and a pixel globe.",
+      "image": "/media/avatar.jpg",
+      "imageAlt": "Zuber Shaikh, Motion Graphic Designer and 3D Artist",
       "twitterHandle": "",
       "noIndex": false
     },
@@ -39,13 +41,13 @@
     },
     "footer": {
       "copyrightStart": 2026,
-      "showAttribution": true
+      "showAttribution": false
     },
     "loader": {
       "enabled": true,
       "minimumDuration": 1800,
       "maxWait": 6000,
-      "label": "Constructa",
+      "label": "Zuber Shaikh",
       "colors": [
         "#f03a17",
         "#1d4ed8",
@@ -56,100 +58,107 @@
     }
   },
   "basics": {
-    "name": "Alex Morgan",
-    "label": "Designer & Developer",
-    "image": "/demo/avatar.svg",
-    "email": "hello@example.com",
-    "url": "https://mirahikari.github.io/astro-constructivist/",
-    "summary": "An independent designer and developer exploring the space between clear systems and expressive interfaces. This fictional profile demonstrates the Constructa theme; every word, image, link and section is configurable in one JSON file.",
+    "name": "Zuber Shaikh",
+    "label": "Motion Graphic Designer / 3D Artist",
+    "image": "/media/avatar.jpg",
+    "email": "zubershaikh2601@gmail.com",
+    "phone": "7304318268",
+    "url": "https://zubershaikh2601-coder.github.io/portfolio-2.0/",
+    "summary": "Skilled Motion Graphic Designer and 3D Artist with expertise in creating dynamic animations and 3D models for videos, games, and advertisements. Adept at combining motion, design, and 3D effects to produce visually engaging content that effectively communicates ideas and stories.",
     "theme": "red",
     "location": {
-      "address": "London",
-      "city": "London",
-      "countryCode": "GB",
-      "region": "United Kingdom"
+      "address": "Kopar Khairane",
+      "city": "Navi Mumbai",
+      "countryCode": "IN",
+      "region": "India"
     },
     "profiles": [
       {
+        "network": "Instagram",
+        "icon": "simple-icons:instagram",
+        "username": "graphic._.exe",
+        "url": "https://www.instagram.com/graphic._.exe?fqnt=bWJydWJpN2VvM3A1"
+      },
+      {
+        "network": "LinkedIn",
+        "icon": "mdi:linkedin",
+        "username": "zuber-shaikh-3b34401b5",
+        "url": "https://www.linkedin.com/in/zuber-shaikh-3b34401b5"
+      },
+      {
+        "network": "Resume (PDF)",
+        "icon": "simple-icons:googledrive",
+        "username": "resume-4.0",
+        "url": "https://drive.google.com/file/d/1oXFRtMR5ZA1Bwrl4uyvlN3vTa1xa_v2-/view?usp=sharing"
+      },
+      {
         "network": "GitHub",
         "icon": "mdi:github",
-        "username": "MiraHikari",
-        "url": "https://github.com/MiraHikari/astro-constructivist"
-      },
-      {
-        "network": "Astro",
-        "icon": "simple-icons:astro",
-        "username": "Astro",
-        "url": "https://astro.build"
-      },
-      {
-        "network": "Source",
-        "icon": "mdi:code-tags",
-        "username": "Constructa",
-        "url": "https://github.com/MiraHikari/astro-constructivist#readme"
+        "username": "zubershaikh2601-coder",
+        "url": "https://github.com/zubershaikh2601-coder"
       }
     ],
     "about": {
       "personalInfo": [
         {
           "label": "Focus",
-          "value": "Design & development"
+          "value": "Motion, 3D & Video"
         },
         {
           "label": "Location",
-          "value": "London, UK"
+          "value": "Navi Mumbai, India"
         },
         {
-          "label": "Practice",
-          "value": "Independent"
+          "label": "Education",
+          "value": "B.Sc. Computer Science"
         },
         {
           "label": "Approach",
-          "value": "Clarity with character"
+          "value": "Technical & Creative"
         }
       ],
       "traits": [
         {
-          "text": "Turn complex ideas into clear interfaces"
+          "text": "Creative motion graphic and 3D artist with a background in Computer Science"
         },
         {
-          "text": "Treat typography as part of the system"
+          "text": "Specializes in dynamic animations, 3D design, and visual effects"
         },
         {
-          "text": "Prototype early and iterate thoughtfully"
+          "text": "Combines technical expertise and artistic creativity to deliver engaging digital content"
         },
         {
-          "text": "Build for keyboard, touch and motion preferences"
+          "text": "Focused on translating complex concepts into compelling visual stories"
         }
       ],
       "highlights": [
         {
-          "text": "Four fictional case studies to demonstrate the layout"
+          "text": "Experienced in projects ranging from branding and commercials to cinematic visuals"
         },
         {
-          "text": "One JSON file controls this entire portfolio"
+          "text": "Integrates generative AI video and voice tools into motion production workflows"
         },
         {
-          "text": "Open-source theme, ready to make your own"
+          "text": "18 motion, AI, typography, and commercial video reels showcased in portfolio archive"
         },
         {
-          "text": "Original vector demo artwork included"
+          "text": "Agency, product tech, and freelance background across five creative roles"
         }
       ],
       "quote": {
-        "text": "Make the useful beautiful, and the beautiful useful.",
+        "text": "Translating complex concepts into compelling visual stories.",
         "values": [
           {
-            "label": "Observe"
+            "label": "Motion"
           },
           {
-            "label": "Question"
+            "label": "3D Design"
           },
           {
-            "label": "Make"
+            "label": "Visual Effects"
           },
           {
-            "label": "Refine"
+            "label": "Storytelling"
           }
         ]
       }
@@ -157,36 +166,36 @@
   },
   "hero": {
     "nameLines": [
-      "Alex",
-      "Morgan"
+      "Zuber",
+      "Shaikh"
     ],
-    "role": "Independent designer & developer",
-    "description": "Thoughtful interfaces. Useful systems. A little unexpected.",
-    "location": "London, United Kingdom",
-    "availability": "Available for select collaborations",
+    "role": "Motion Graphic Designer / 3D Artist",
+    "description": "Dynamic animations, 3D visuals, and video edits that turn concepts into compelling stories.",
+    "location": "Navi Mumbai, India",
+    "availability": "Available for motion & 3D projects",
     "cta": {
       "label": "Explore the work",
       "href": "#projects"
     },
     "metrics": [
       {
-        "value": "04",
-        "label": "Selected projects"
+        "value": "07",
+        "label": "Showcase categories"
       },
       {
-        "value": "03",
-        "label": "Disciplines"
+        "value": "05",
+        "label": "Agency & studio roles"
       },
       {
-        "value": "01",
-        "label": "Independent practice"
+        "value": "18",
+        "label": "Archived video reels"
       },
       {
-        "value": "∞",
-        "label": "Ideas to explore"
+        "value": "13",
+        "label": "Core tools & skills"
       }
     ],
-    "note": "Design with intent. Build for people.",
+    "note": "Motion. 3D. Visual Storytelling.",
     "scrollLabel": "Scroll to unfold",
     "typography": {
       "mixed": true,
@@ -198,16 +207,16 @@
       "autoRotate": true,
       "speed": 0.12,
       "dotSize": 2.2,
-      "latitude": 51.5,
-      "longitude": -0.12,
-      "label": "Based in London. Building everywhere."
+      "latitude": 19.1036,
+      "longitude": 73.0102,
+      "label": "Based in Navi Mumbai. Creating for screens everywhere."
     },
     "marquee": [
-      "Design & development",
-      "Open source",
-      "Thoughtful systems",
-      "Type & motion",
-      "Independent practice"
+      "Motion Graphics",
+      "3D Art & Blender",
+      "Video Editing",
+      "Kinetic Typography",
+      "AI Video Workflows"
     ]
   },
   "sections": [
@@ -225,7 +234,7 @@
       "id": "about",
       "label": "About",
       "title": "About",
-      "kicker": "The person behind the work",
+      "kicker": "A little about me",
       "tagline": "Manifesto",
       "tone": "paper",
       "nav": true,
@@ -235,7 +244,7 @@
       "id": "experience",
       "label": "Experience",
       "title": "Experience",
-      "kicker": "Practice, in progress",
+      "kicker": "Work experience",
       "tagline": "Service record",
       "tone": "ink",
       "nav": true,
@@ -245,7 +254,7 @@
       "id": "projects",
       "label": "Projects",
       "title": "Selected work",
-      "kicker": "A selection of things made",
+      "kicker": "Reels & visual showcases",
       "tagline": "Case files",
       "tone": "paper",
       "nav": true,
@@ -255,7 +264,7 @@
       "id": "education",
       "label": "Education",
       "title": "Education",
-      "kicker": "Always a student",
+      "kicker": "Academic foundation",
       "tagline": "Learning",
       "tone": "paper",
       "nav": false,
@@ -264,8 +273,8 @@
     {
       "id": "skills",
       "label": "Skills",
-      "title": "Working materials",
-      "kicker": "Tools for the work",
+      "title": "Skills & expertise",
+      "kicker": "Software, design & AI tools",
       "tagline": "Materials",
       "tone": "ink",
       "nav": false,
@@ -274,8 +283,8 @@
     {
       "id": "gallery",
       "label": "Gallery",
-      "title": "Field notes",
-      "kicker": "Looking outside the screen",
+      "title": "Frames & stills",
+      "kicker": "Selected captures from the archive",
       "tagline": "Contact sheet",
       "tone": "paper",
       "nav": false,
@@ -285,7 +294,7 @@
       "id": "contact",
       "label": "Contact",
       "title": "Contact",
-      "kicker": "Start a conversation",
+      "kicker": "Connect with me",
       "tagline": "Transmission",
       "tone": "accent",
       "nav": true,
@@ -294,537 +303,501 @@
   ],
   "work": [
     {
-      "name": "Independent Practice",
-      "position": "Designer & Developer",
-      "location": "London",
-      "location_type": "Remote",
-      "url": "https://example.com",
-      "startDate": "2023-01",
-      "summary": "Example role: bring visual identity, interaction and implementation together. Replace this entry with your own work history.",
+      "name": "Kinnect Media Pvt Ltd",
+      "position": "Video Editor & Motion Graphic Artist",
+      "location": "Mumbai",
+      "location_type": "Agency",
+      "startDate": "2026-06",
+      "summary": "Creating dynamic animations, motion graphics, visual effects, and AI-assisted video content for digital and brand campaigns.",
       "responsibilities": [
-        "Translate briefs into accessible design systems",
-        "Build and maintain fast static experiences",
-        "Document design decisions for future collaborators"
-      ],
-      "achievements": [
-        "A coherent handoff from exploration to production",
-        "Reduced visual complexity without losing character"
+        "Create dynamic animations, motion graphics, and visual effects",
+        "Integrate AI tools to produce more engaging video content",
+        "Edit commercial and social deliverables for agency campaigns"
       ],
       "skills": {
-        "TypeScript": "simple-icons:typescript",
-        "Astro": "simple-icons:astro",
-        "CSS": "simple-icons:css",
-        "Figma": "simple-icons:figma"
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro",
+        "Photoshop": "simple-icons:adobephotoshop",
+        "Google Veo": "simple-icons:google"
       }
     },
     {
-      "name": "Form & Function Studio",
-      "position": "Creative Developer",
-      "location": "London",
-      "location_type": "Hybrid",
-      "startDate": "2021-06",
-      "endDate": "2022-12",
-      "summary": "Example role: prototype expressive digital experiences with a multidisciplinary team. This is fictional demo content, not a real employment claim.",
+      "name": "Sociomark",
+      "position": "Video Editor & Motion Graphic Artist",
+      "location": "Navi Mumbai",
+      "location_type": "Agency",
+      "startDate": "2026-01",
+      "endDate": "2026-06",
+      "summary": "Produced dynamic animations, motion graphics, and visual effects incorporating AI tools for agency deliverables.",
       "responsibilities": [
-        "Prototype scroll-driven interactions",
-        "Connect reusable components to structured content"
-      ],
-      "achievements": [
-        "Delivered documented and reusable interface patterns"
+        "Create dynamic animations, motion graphics, and visual effects",
+        "Include AI tools in production workflows to make content more engaging"
       ],
       "skills": {
-        "JavaScript": "simple-icons:javascript",
-        "Vue": "simple-icons:vuedotjs",
-        "Git": "simple-icons:git"
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro",
+        "Illustrator": "simple-icons:adobeillustrator",
+        "ElevenLabs": "simple-icons:elevenlabs"
+      }
+    },
+    {
+      "name": "The Starter Labs",
+      "position": "Motion Graphic Artist",
+      "location": "Mumbai",
+      "location_type": "Agency",
+      "startDate": "2024-11",
+      "endDate": "2026-01",
+      "summary": "Delivered dynamic animations, motion graphics, visual effects, and AI-enhanced video content across client projects.",
+      "responsibilities": [
+        "Expertise in creating dynamic animations, motion graphics, and visual effects",
+        "Incorporated AI tools to create more engaging visual content"
+      ],
+      "skills": {
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro",
+        "Blender": "simple-icons:blender",
+        "Midjourney": "mdi:palette-outline"
+      }
+    },
+    {
+      "name": "Oxstren Wearable Technologies Pvt Ltd",
+      "position": "Motion Graphic Artist",
+      "startDate": "2023-10",
+      "endDate": "2024-03",
+      "summary": "Created dynamic animations, motion graphics, and visual effects for wearable technology products and campaigns.",
+      "responsibilities": [
+        "Expertise in creating dynamic animations, motion graphics, and visual effects",
+        "Proficient in Adobe After Effects, Premiere Pro, and other motion design software"
+      ],
+      "skills": {
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro"
+      }
+    },
+    {
+      "name": "Aashman Foundation",
+      "position": "Graphic Designer & Motion Graphic Artist",
+      "location_type": "Freelance",
+      "startDate": "2023-03",
+      "endDate": "2023-10",
+      "summary": "Produced graphic design and motion graphics applying animation, typography, color theory, and composition.",
+      "responsibilities": [
+        "Worked across Adobe After Effects, Premiere Pro, Photoshop, and Illustrator",
+        "Applied animation, typography, color theory, and composition across deliverables"
+      ],
+      "skills": {
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro",
+        "Photoshop": "simple-icons:adobephotoshop",
+        "Illustrator": "simple-icons:adobeillustrator"
       }
     }
   ],
   "volunteer": [],
   "projects": [
     {
-      "name": "Forma Studio",
-      "description": "A fictional architecture journal exploring how space, type and structure can work together.",
+      "name": "Motion Graphic Animation",
+      "description": "Six commercial and brand motion graphic reels featuring 3D product renders, 2D character animation, and visual effects.",
       "isActive": true,
       "highlights": [
-        "Editorial grids that adapt to every viewport",
-        "A restrained palette with architectural rhythm",
-        "Keyboard-friendly navigation throughout",
-        "Original vector mockup included with the theme"
+        "Product-focused 3D and 2.5D motion compositions",
+        "Six vertical motion graphic reels hosted in the portfolio",
+        "Produced with Adobe After Effects, Blender, and Premiere Pro"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
+      "videos": [
+        {
+          "url": "/videos/ponds-hydration.mp4",
+          "title": "Pond's Hydra Miracle"
+        },
+        {
+          "url": "/videos/ponds-light.mp4",
+          "title": "Pond's Light Moisturiser"
+        },
+        {
+          "url": "/videos/d-wave.mp4",
+          "title": "The D Wave Plumping Gel"
+        },
+        {
+          "url": "/videos/skincare-tag.mp4",
+          "title": "Skincare Motion Reel"
+        },
+        {
+          "url": "/videos/aster-reel.mp4",
+          "title": "Aster DM Healthcare"
+        },
+        {
+          "url": "/videos/shyro-vertical.mp4",
+          "title": "Shyro Motion Reel"
+        }
+      ],
       "image": {
-        "url": "/demo/project-forma.svg",
+        "url": "/media/project-motion.jpg",
         "position": "container"
       }
     },
     {
-      "name": "Common Ground",
-      "description": "A concept platform for people who make useful things together. Less interface, more intention.",
+      "name": "AI Video Productions",
+      "description": "Generative AI-assisted video productions blending 3D wireframe transitions, surreal visuals, and AI voice pipelines.",
       "isActive": true,
       "highlights": [
-        "A clear, flexible identity system",
-        "Human-readable content and open layouts",
-        "Progressive enhancement over client-side complexity"
+        "Commercial and concept AI reels powered by generative video tools",
+        "Combines Midjourney, Google Veo, Higgsfield AI, Adobe Firefly, and ElevenLabs",
+        "Composited and finished in After Effects and Premiere Pro"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
+      "videos": [
+        {
+          "url": "/videos/knorr-soup.mp4",
+          "title": "Knorr Soup Botanical AI"
+        },
+        {
+          "url": "/videos/titan-watch.mp4",
+          "title": "Titan Watch Veo Film"
+        },
+        {
+          "url": "/videos/milo-reel.mp4",
+          "title": "Milo Every Hour"
+        }
+      ],
       "image": {
-        "url": "/demo/project-common.svg",
+        "url": "/media/project-ai-video.jpg",
         "position": "container"
       }
     },
     {
-      "name": "Open Index",
-      "description": "An imagined research library. A place for references, connections and ideas worth keeping.",
+      "name": "Kinetic Typography & Motion Posters",
+      "description": "Expressive kinetic typography animations and campaign motion posters built around rhythm, hierarchy, and visual impact.",
       "isActive": true,
       "highlights": [
-        "Structured information with room to breathe",
-        "Fast search and carefully considered hierarchy",
-        "A complete example case, not a claimed client project"
+        "Campaign typography reels and animated title compositions",
+        "Built for festive campaigns and product technology callouts",
+        "Crafted with Illustrator, Photoshop, and After Effects"
       ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
+      "videos": [
+        {
+          "url": "/videos/slate-buyer-centric.mp4",
+          "title": "140 Crore Visits"
+        },
+        {
+          "url": "/videos/schwarzkopf-bondxtend.mp4",
+          "title": "Bondxtend Typography"
+        }
+      ],
       "image": {
-        "url": "/demo/project-index.svg",
+        "url": "/media/project-typography.jpg",
         "position": "container"
       }
     },
     {
-      "name": "Fieldwork",
-      "description": "A self-initiated concept archive of color, shape and quiet observations.",
+      "name": "Talking Head & Narrative Edits",
+      "description": "Animation-driven talking head edits combining pacing, screen callouts, subtitles, and motion overlays for clear storytelling.",
+      "isActive": true,
+      "highlights": [
+        "Animation-based talking head and brand narrative reels",
+        "Integrated UI callouts, captions, and rhythmic pacing",
+        "Edited for social and commercial campaigns in Premiere Pro & After Effects"
+      ],
+      "videos": [
+        {
+          "url": "/videos/hosting-ghost-town.mp4",
+          "title": "BigRock Ghost Town"
+        },
+        {
+          "url": "/videos/schwarzkopf-2026.mp4",
+          "title": "Schwarzkopf Pro 2026"
+        }
+      ],
+      "image": {
+        "url": "/media/project-talking-head.jpg",
+        "position": "container"
+      }
+    },
+    {
+      "name": "Video-Based Commercial Edits",
+      "description": "Atmospheric video-based edits featuring mood lighting, color grading, sound-synced cuts, and campaign storytelling.",
+      "isActive": true,
+      "highlights": [
+        "Mood-driven lighting, grading, and rhythmic editorial pacing",
+        "Commercial deliverables across fitness and beauty campaigns",
+        "Cut, graded, and finished in Premiere Pro and After Effects"
+      ],
+      "videos": [
+        {
+          "url": "/videos/promo-reel.mp4",
+          "title": "Orangetheory Spooky Promo"
+        },
+        {
+          "url": "/videos/hell-week.mp4",
+          "title": "Hell Week Campaign"
+        },
+        {
+          "url": "/videos/schwarzkopf-color-freeze.mp4",
+          "title": "Bonacure Color Freeze"
+        }
+      ],
+      "image": {
+        "url": "/media/project-video-edit.jpg",
+        "position": "container"
+      }
+    },
+    {
+      "name": "Animated Intro Sequence",
+      "description": "Widescreen character-driven animated intro combining custom illustration, halftone textures, and fluid motion.",
+      "isActive": true,
+      "highlights": [
+        "16:9 widescreen animated opener",
+        "Illustrated character animation with layered linework",
+        "Built for video series and digital channels"
+      ],
+      "videos": [
+        {
+          "url": "/videos/intro-podcast.mp4",
+          "title": "Podcast Animated Intro"
+        }
+      ],
+      "image": {
+        "url": "/media/animated-intro.jpg",
+        "position": "container"
+      }
+    },
+    {
+      "name": "Podcast Teaser Promo",
+      "description": "High-energy teaser promo utilizing brush-stroke textures, cutout photography, and bold typographic transitions.",
       "isActive": false,
       "highlights": [
-        "Art direction without decorative noise",
-        "Responsive image and type compositions",
-        "Original SVG artwork with no remote image dependency"
+        "16:9 widescreen podcast launch teaser",
+        "Mixed-media cutout and brush-mask transitions",
+        "Designed to drive anticipation across digital channels"
       ],
-      "url": "https://example.com",
+      "videos": [
+        {
+          "url": "/videos/podcast-prebuzz-promo.mp4",
+          "title": "Podcast Pre-Buzz Promo"
+        }
+      ],
       "image": {
-        "url": "/demo/project-fieldwork.svg",
+        "url": "/media/teaser-promo.jpg",
         "position": "container"
       }
     }
   ],
   "education": [
     {
-      "institution": "Independent Learning",
-      "area": "Design systems & creative development",
-      "studyType": "Ongoing practice",
-      "startDate": "2023-01"
-    },
-    {
-      "institution": "Example School of Design",
-      "area": "Communication & digital design",
-      "studyType": "Fictional demo qualification",
-      "startDate": "2018-09",
-      "endDate": "2021-06"
+      "institution": "Pillai College of Arts, Commerce and Science",
+      "area": "Computer Science",
+      "studyType": "B.Sc. Computer Science",
+      "startDate": "2019-06",
+      "endDate": "2022-05"
     }
   ],
-  "certificates": [
-    {
-      "name": "Accessible Interface Design",
-      "date": "2025-06",
-      "issuer": "Example learning record"
-    }
-  ],
+  "certificates": [],
   "awards": [],
   "publications": [],
   "skills": [
     {
-      "name": "HTML",
-      "icon": "simple-icons:html5",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend"
-      ]
-    },
-    {
-      "name": "CSS",
-      "icon": "ri:css3-fill",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "icon": "simple-icons:javascript",
+      "name": "Adobe After Effects",
+      "icon": "simple-icons:adobeaftereffects",
       "level": "Expert",
-      "category": "Core",
+      "category": "Motion & 3D",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Full-Stack"
+        "Motion Graphics",
+        "Animation",
+        "Visual Effects",
+        "Compositing"
       ]
     },
     {
-      "name": "Tailwind",
-      "icon": "mdi:tailwind",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "icon": "simple-icons:typescript",
+      "name": "Adobe Premiere Pro",
+      "icon": "simple-icons:adobepremierepro",
       "level": "Expert",
-      "category": "Core",
+      "category": "Motion & 3D",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
+        "Video Editing",
+        "Color Grading",
+        "Commercial Edits",
+        "Post-Production"
       ]
     },
     {
-      "name": "Node",
-      "icon": "ri:nodejs-line",
+      "name": "Blender",
+      "icon": "simple-icons:blender",
       "level": "Intermediate",
-      "category": "Backend",
+      "category": "Motion & 3D",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "JavaScript",
-        "Server"
+        "3D Modeling",
+        "3D Animation",
+        "Rendering",
+        "Visual Effects"
       ]
     },
     {
-      "name": "SQL",
-      "icon": "simple-icons:mysql",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Database",
-        "SQL",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "MongoDB",
-      "icon": "simple-icons:mongodb",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Database",
-        "Files",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "Git",
-      "icon": "mdi:git",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "icon": "mdi:github",
+      "name": "Adobe Photoshop",
+      "icon": "simple-icons:adobephotoshop",
       "level": "Expert",
-      "category": "Tooling",
+      "category": "Graphic Design",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
+        "Retouching",
+        "Compositing",
+        "Poster Design",
+        "Visual Design"
       ]
     },
     {
-      "name": "Next.js",
-      "icon": "ri:nextjs-line",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "icon": "mdi:react",
+      "name": "Adobe Illustrator",
+      "icon": "simple-icons:adobeillustrator",
       "level": "Expert",
-      "category": "Frontend",
+      "category": "Graphic Design",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
+        "Vector Graphics",
+        "Logo Design",
+        "Brand Identity",
+        "Typography"
       ]
     },
     {
-      "name": "Vue",
-      "icon": "mdi:vuejs",
+      "name": "Logo & Brand Identity",
+      "icon": "mdi:shape-outline",
       "level": "Intermediate",
-      "category": "Frontend",
+      "category": "Graphic Design",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
+        "Branding",
+        "Visual Systems",
+        "Logo Design"
       ]
     },
     {
-      "name": "Docker",
-      "icon": "mdi:docker",
+      "name": "Poster & Environmental Design",
+      "icon": "mdi:layers-outline",
       "level": "Intermediate",
-      "category": "Tooling",
+      "category": "Graphic Design",
       "keywords": [
-        "Virtual Environments",
-        "Backend"
+        "Poster Design",
+        "Environmental Design",
+        "Composition",
+        "Color Theory"
       ]
     },
     {
-      "name": "NestJS",
-      "icon": "simple-icons:nestjs",
+      "name": "Google Veo",
+      "icon": "simple-icons:google",
       "level": "Intermediate",
-      "category": "Backend",
+      "category": "AI Tools",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "IOC"
+        "AI Video",
+        "Generative Video"
       ]
     },
     {
-      "name": "Vite",
-      "icon": "simple-icons:vite",
+      "name": "Midjourney",
+      "icon": "mdi:palette-outline",
       "level": "Intermediate",
-      "category": "Tooling",
+      "category": "AI Tools",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Build Tool"
+        "AI Imagery",
+        "Concept Art",
+        "Visual Exploration"
       ]
     },
     {
-      "name": "WordPress",
-      "icon": "ri:wordpress-fill",
+      "name": "ElevenLabs",
+      "icon": "simple-icons:elevenlabs",
       "level": "Intermediate",
-      "category": "Tooling",
+      "category": "AI Tools",
       "keywords": [
-        "PHP",
-        "Full-Stack",
-        "Frontend"
+        "AI Voice",
+        "Audio Synthesis"
       ]
     },
     {
-      "name": "Golang",
-      "icon": "simple-icons:go",
-      "level": "Beginner",
-      "category": "Core",
-      "keywords": [
-        "Backend",
-        "Cloud Services"
-      ]
-    },
-    {
-      "name": "Astro",
-      "icon": "simple-icons:astro",
-      "level": "Expert",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "SSR",
-        "Static Generation",
-        "Multiple Themes"
-      ]
-    },
-    {
-      "name": "PHP",
-      "icon": "simple-icons:php",
+      "name": "Higgsfield AI",
+      "icon": "ri:sparkling-line",
       "level": "Intermediate",
-      "category": "Core",
+      "category": "AI Tools",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "Full-Stack"
+        "AI Video",
+        "Motion Generation"
       ]
     },
     {
-      "name": "Nginx",
-      "icon": "simple-icons:nginx",
+      "name": "Adobe Firefly",
+      "icon": "mdi:creation",
       "level": "Intermediate",
-      "category": "Backend",
+      "category": "AI Tools",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "Web Server"
+        "Generative Fill",
+        "AI Design"
       ]
     },
     {
-      "name": "Tauri",
-      "icon": "simple-icons:tauri",
+      "name": "ChatGPT",
+      "icon": "simple-icons:openai",
       "level": "Intermediate",
-      "category": "Other",
+      "category": "AI Tools",
       "keywords": [
-        "Desktop Apps",
-        "Rust",
-        "WebView",
-        "Cross-Platform"
-      ]
-    },
-    {
-      "name": "Rust",
-      "icon": "simple-icons:rust",
-      "level": "Intermediate",
-      "category": "Core",
-      "keywords": [
-        "Desktop Apps",
-        "WebView",
-        "Systems Programming",
-        "High Performance"
-      ]
-    },
-    {
-      "name": "Socket.IO",
-      "icon": "simple-icons:socketdotio",
-      "level": "Beginner",
-      "category": "Backend",
-      "keywords": [
-        "Real-Time Communication",
-        "Websocket"
-      ]
-    },
-    {
-      "name": "Electron",
-      "icon": "simple-icons:electron",
-      "level": "Beginner",
-      "category": "Other",
-      "keywords": [
-        "Desktop Apps",
-        "WebView"
-      ]
-    },
-    {
-      "name": "Shell",
-      "icon": "simple-icons:shell",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
+        "Ideation",
         "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Linux",
-      "icon": "simple-icons:linux",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "OS",
-        "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Vercel",
-      "icon": "simple-icons:vercel",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Netlify",
-      "icon": "simple-icons:netlify",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Tencent Cloud",
-      "icon": "mdi:cloud-outline",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Cloud Services"
-      ]
-    },
-    {
-      "name": "Cloudflare Edge Functions",
-      "icon": "simple-icons:cloudflare",
-      "level": "Expert",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Edge Computing"
+        "Workflow"
       ]
     }
   ],
   "languages": [
     {
       "language": "English",
-      "fluency": "Native"
+      "fluency": "Fluent"
     },
     {
-      "language": "French",
-      "fluency": "Conversational"
+      "language": "Hindi",
+      "fluency": "Fluent"
     }
   ],
   "interests": [
     {
-      "name": "Visual culture",
+      "name": "Visual storytelling",
       "keywords": [
+        "3D Animation",
         "Typography",
-        "Architecture",
-        "Photography"
+        "Cinematic VFX",
+        "AI Video"
       ]
     }
   ],
   "references": [],
   "images": {
-    "intro": "A fictional field notebook of color, geometry and form. Original vector compositions, included with the theme.",
+    "intro": "Selected stills, portraits, and video frames captured from Zuber's motion graphics and design archive.",
     "list": [
       {
-        "image": "/demo/study-01.svg",
-        "alt": "Abstract vermilion circle above a dark horizon",
-        "desc": "Study 01 / Horizon"
+        "image": "/media/project-artists.jpg",
+        "alt": "Kinetic typography motion poster frame reading ARTISTS behind a leaping dancer",
+        "desc": "01 / Kinetic Motion Poster"
       },
       {
-        "image": "/demo/study-02.svg",
-        "alt": "Overlapping architectural arches in cream and blue",
-        "desc": "Study 02 / Aperture"
+        "image": "/media/pen-display.png",
+        "alt": "Hands working with a stylus on a digital pen display and keyboard",
+        "desc": "02 / Studio Workflow"
       },
       {
-        "image": "/demo/study-03.svg",
-        "alt": "A typographic grid in warm gray and acid yellow",
-        "desc": "Study 03 / Rhythm"
+        "image": "/media/hero-portrait.jpg",
+        "alt": "Black-and-white side-profile portrait of Zuber Shaikh",
+        "desc": "03 / Monochrome Profile"
       },
       {
-        "image": "/demo/study-04.svg",
-        "alt": "Geometric stair forms on terracotta paper",
-        "desc": "Study 04 / Ascent"
+        "image": "/media/avatar.jpg",
+        "alt": "Black-and-white smiling portrait of Zuber Shaikh",
+        "desc": "04 / Portrait"
+      },
+      {
+        "image": "/media/animated-intro.jpg",
+        "alt": "Illustrated character frame from an animated intro sequence",
+        "desc": "05 / Animated Intro Frame"
+      },
+      {
+        "image": "/media/teaser-promo.jpg",
+        "alt": "Mixed-media brush stroke and cutout frame for a podcast teaser promo",
+        "desc": "06 / Teaser Promo Frame"
       }
     ]
   },
   "ui": {
-    "site.tagline": "Considered type. Honest structure. Made for the web.",
+    "site.tagline": "Motion. 3D. Visual storytelling.",
     "site.skip": "Skip to content",
     "site.index": "Index",
     "site.openIndex": "Open the section index",
@@ -832,10 +805,10 @@
     "site.sectionIndex": "Section index",
     "site.backToTop": "Back to top",
     "site.profiles": "Profiles",
-    "site.themeCredit": "Built with Constructa",
-    "site.themeDescription": "A constructivist Astro theme. One file. Entirely yours.",
+    "site.themeCredit": "Zuber Shaikh",
+    "site.themeDescription": "Portfolio of Zuber Shaikh, Motion Graphic Designer & 3D Artist.",
     "site.print": "Print / PDF",
-    "site.attribution": "Constructa theme demo. Alex Morgan and the projects shown are fictional.",
+    "site.attribution": "Portfolio of Zuber Shaikh.",
     "footer.contact": "Contact",
     "footer.elsewhere": "Elsewhere",
     "footer.colophon": "Colophon",
@@ -843,7 +816,7 @@
     "footer.type": "Type: Anton, Space Grotesk, Instrument Serif, JetBrains Mono.",
     "footer.build": "Build: Astro, GSAP, Lenis, TypeScript.",
     "footer.grid": "Grid: twelve columns, considered type, one signal.",
-    "footer.rights": "Demo content for the Constructa theme",
+    "footer.rights": "All rights reserved",
     "hero.reroll": "Remix the type",
     "hero.pause": "Pause globe rotation",
     "hero.play": "Resume globe rotation",
@@ -872,7 +845,7 @@
     "common.archive": "Archive",
     "common.case": "Case",
     "common.caseFile": "Case file",
-    "common.visitProject": "Visit project",
+    "common.visitProject": "Watch reel",
     "common.openImage": "Open image",
     "common.imageLabel": "Open image: {name}",
     "common.sourceLabel": "Source: {name}",
@@ -887,16 +860,16 @@
     "cursor.view": "View",
     "cursor.open": "Open",
     "cursor.drag": "Drag",
-    "cursor.visit": "Visit",
+    "cursor.visit": "Watch",
     "cursor.mail": "Mail",
     "section.continue": "Continue the story",
     "about.facts": "Facts",
     "about.traits": "Traits",
-    "about.intro": "A mind in motion",
-    "about.manifestoFirst": "Curiosity in.",
-    "about.manifestoMiddle": "Useful things",
+    "about.intro": "A little about me",
+    "about.manifestoFirst": "Concepts in.",
+    "about.manifestoMiddle": "Visual stories",
     "about.manifestoLast": "out.",
-    "about.note": "A fictional profile. A fully working theme.",
+    "about.note": "Computer Science roots. Motion & 3D craft.",
     "about.principle": "Operating principle",
     "about.values": "Values",
     "about.method": "Working method",
@@ -908,21 +881,21 @@
     "about.publications": "Publications",
     "about.requestReference": "Request a reference",
     "experience.roles": "Roles",
-    "experience.intro": "From ideas to working systems",
-    "experience.statement": "Ship the whole system, not just the surface.",
+    "experience.intro": "From concepts to final renders",
+    "experience.statement": "Combining motion design, 3D craft, and AI workflows.",
     "experience.openRecord": "Open full record",
     "experience.closeRecord": "Close full record",
     "experience.responsibilities": "Responsibilities",
     "experience.achievements": "Achievements",
-    "experience.stackLabel": "{name} tech stack",
+    "experience.stackLabel": "{name} tool stack",
     "education.schools": "Schools",
     "education.score": "Score",
     "education.courses": "Courses",
     "education.certificates": "Certificates",
     "education.intro": "Formal record",
-    "education.statementFirst": "Learn deliberately.",
-    "education.statementLast": "Build continuously.",
-    "education.note": "A record of learning, not a finish line.",
+    "education.statementFirst": "Technical roots.",
+    "education.statementLast": "Visual expression.",
+    "education.note": "A Computer Science foundation supporting motion, 3D, and VFX.",
     "education.certification": "Certification",
     "education.certified": "Certified",
     "education.records": "Records",
@@ -931,16 +904,19 @@
     "education.issued": "Issued",
     "education.verify": "Verify credential",
     "education.asideTitle": "Plate note",
-    "education.aside": "Education supplies the frame; practice supplies the proof.",
+    "education.aside": "Technical understanding supports expressive animation, 3D, and visual effects.",
     "projects.cases": "Cases",
-    "projects.index": "Index of works",
-    "projects.select": "Select a case",
+    "projects.index": "Index of reels",
+    "projects.select": "Select a showcase",
     "projects.selected": "Selected work",
     "projects.explore": "Scroll to explore",
-    "projects.navigation": "Choose a project",
+    "projects.navigation": "Choose a showcase",
     "case.closeLabel": "Close case file",
     "case.hint": "Esc to close · ← → to browse",
     "case.figure": "Fig.",
+    "case.reel": "Reel",
+    "case.reels": "Reels",
+    "case.selectReel": "Select reel {number}",
     "case.previous": "Prev case",
     "case.next": "Next case",
     "case.previousLabel": "Previous case: {name}",
@@ -948,8 +924,8 @@
     "skills.skills": "Skills",
     "skills.groups": "Groups",
     "skills.intro": "Working materials",
-    "skills.statement": "The stack is a set of tools, not a personality.",
-    "skills.note": "Levels describe working fluency. Filter the board to inspect a discipline.",
+    "skills.statement": "Design fundamentals, motion tools, and generative AI workflows.",
+    "skills.note": "Filter by discipline to inspect software, graphic design, and AI tools.",
     "skills.filterLabel": "Filter skills by category",
     "skills.all": "All",
     "skills.other": "Other",
@@ -961,13 +937,13 @@
     "skills.beginner": "Beginner",
     "skills.entries": "entries",
     "skills.categories": "categories",
-    "skills.inventory": "Machine-readable inventory",
-    "skills.footnote": "The board is the raw material. The case files are the evidence.",
+    "skills.inventory": "Tool & discipline inventory",
+    "skills.footnote": "The tools behind the reels. See selected work for live frames.",
     "gallery.frames": "Frames",
     "gallery.empty": "No images in this collection.",
-    "gallery.intro": "Field notes",
-    "gallery.statementFirst": "Life,",
-    "gallery.statementLast": "not pixels.",
+    "gallery.intro": "Stills & frames",
+    "gallery.statementFirst": "Frames,",
+    "gallery.statementLast": "in motion.",
     "gallery.viewLabel": "Gallery view",
     "gallery.board": "Board",
     "gallery.strip": "Strip",
@@ -991,18 +967,18 @@
     "contact.intro": "Good things start with a conversation",
     "contact.statementFirst": "Let's make",
     "contact.statementMiddle": "something",
-    "contact.statementLast": "matter.",
+    "contact.statementLast": "move.",
     "contact.copyLabel": "Copy {email} to clipboard",
     "contact.copied": "Copied",
     "contact.selected": "Selected",
     "contact.copyManually": "Copy manually",
     "contact.copyFailed": "Copy failed",
-    "contact.note": "This is the Constructa theme demo. Replace this address and every line of copy in cv.json.",
+    "contact.note": "Available for motion graphics, 3D design, video editing, and AI-assisted campaigns. Email or call directly.",
     "contact.details": "Contact details",
     "contact.seal": "Open to conversation",
     "contact.statusLabel": "Status",
-    "contact.status": "Open to collaboration",
-    "contact.statusNote": "A fictional designer profile showing what your portfolio can become.",
+    "contact.status": "Open to new projects",
+    "contact.statusNote": "Motion graphics, 3D visuals, and commercial video editing.",
     "contact.elsewhere": "Elsewhere / Profiles",
     "contact.channels": "channels",
     "contact.end": "End of dossier",
@@ -1030,7 +1006,7 @@
     "index.result": "result",
     "index.results": "results",
     "print.issue": "Portfolio / Print edition",
-    "print.tagline": "Design with intent. Build for people.",
+    "print.tagline": "Motion. 3D. Visual Storytelling.",
     "print.colophon": "Set in Anton · Space Grotesk · JetBrains Mono",
     "poster.eyebrow": "Studio / Print edition",
     "poster.title": "Poster studio",
@@ -1042,13 +1018,13 @@
     "poster.reprint": "Reprint",
     "poster.downloadSvg": "Download SVG",
     "poster.downloadPng": "Download PNG",
-    "poster.sheetTitle": "Constructivist dossier · 1200 × 1600",
+    "poster.sheetTitle": "Portfolio dossier · 1200 × 1600",
     "poster.print": "Print",
     "poster.seed": "Seed",
     "poster.portfolio": "Portfolio",
     "poster.description": "Seeded poster in the current palette. {label}. {email}.",
     "poster.edition": "Open edition",
-    "poster.alt": "{name} · constructivist poster, seed {seed}",
+    "poster.alt": "{name} · portfolio poster, seed {seed}",
     "poster.ready": "Poster ready. Reprint to compose another edition.",
     "poster.reprinted": "Reprinted · seed {seed}",
     "poster.pngPending": "Preparing PNG…",
@@ -1106,12 +1082,12 @@
     "loader.ready": "Composition ready",
     "loader.enter": "Enter site",
     "story.top": "Everything starts with a point of view.",
-    "story.about": "A point of view becomes a way of working.",
-    "story.experience": "Ideas become practice.",
-    "story.projects": "Practice takes its final form.",
-    "story.education": "Every finished form starts another question.",
-    "story.skills": "The materials behind the work.",
-    "story.gallery": "A different way of looking.",
+    "story.about": "A point of view becomes a craft.",
+    "story.experience": "Ideas become motion.",
+    "story.projects": "Motion takes its final form.",
+    "story.education": "Every finished frame starts another question.",
+    "story.skills": "The tools behind the work.",
+    "story.gallery": "Stills pulled from the timeline.",
     "story.contact": "A good conversation changes the shape of things."
   }
 }

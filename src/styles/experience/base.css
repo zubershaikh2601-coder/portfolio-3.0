@@ -6,6 +6,12 @@
   --shell: 96rem;
 }
 
+@media (min-width: 80rem) {
+  :root {
+    --gutter: clamp(4.75rem, 5vw, 5.75rem);
+  }
+}
+
 html {
   scroll-padding-top: calc(var(--header-height) + 1.5rem);
 }
@@ -204,16 +210,20 @@ html.scroll-ready {
   background: var(--bg) !important;
   backdrop-filter: blur(8px);
   font-size: 0.55rem !important;
+  transition: opacity 0.25s;
+}
+
+@media (max-width: 107.99rem) {
+  .scene-hud {
+    display: none !important;
+  }
 }
 
 html[data-active-section="top"] .scene-hud,
-html[data-active-section="projects"] .scene-hud {
+html[data-active-section="projects"] .scene-hud,
+html.rail-hidden .scene-hud {
   opacity: 0;
   pointer-events: none;
-}
-
-.scene-hud {
-  transition: opacity 0.25s;
 }
 
 .plate {
@@ -269,8 +279,9 @@ html[data-active-section="projects"] .scene-hud {
 
 .plate-head__title {
   margin-top: 1rem;
+  padding-bottom: 0.08em;
   font-size: clamp(3.7rem, 9.5vw, 9rem);
-  line-height: 0.91;
+  line-height: 1;
   letter-spacing: -0.025em;
   overflow: clip;
 }

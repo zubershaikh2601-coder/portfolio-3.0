@@ -6,6 +6,7 @@ import { asset, text } from '@/data/site'
 import { stripLeadingEmoji } from '@/utils/text'
 import ProjectArtwork from './ProjectArtwork.astro'
 import ProjectLinks from './ProjectLinks.astro'
+import { getProjectReels } from './reels'
 import StatusStamp from './StatusStamp.astro'
 
 interface Props {
@@ -18,6 +19,7 @@ const { project, index, total } = Astro.props
 const isLive = project.isActive !== false
 const number = String(index + 1).padStart(2, '0')
 const { image } = project
+const reels = getProjectReels(project)
 const mediaClass = image?.position === 'container'
 ? 'project__media--contain'
 : 'project__media--cover'
@@ -76,8 +78,19 @@ const titleSize = Math.min(7.5, 85 / Math.max(project.name.length, 8))
       )}
       <footer class="project__footer">
         <button class="btn" type="button" data-case-open data-case-index={index} aria-haspopup="dialog" aria-controls="projectCase" aria-label={text('common.caseLabel').replace('{name}', project.name)}>
-          <Icon name="mdi:file-document-outline" width={15} height={15} aria-hidden="true" />
-          {text('common.caseFile')}
+          <Icon
+            name={reels.length > 0
+              ? 'mdi:play-circle-outline'
+              : 'mdi:file-document-outline'}
+            width={15}
+            height={15}
+            aria-hidden="true"
+          />
+          {reels.length > 0
+            ? `${text('common.caseFile')} · ${String(reels.length).padStart(2, '0')} ${reels.length === 1
+              ? text('case.reel')
+              : text('case.reels')}`
+            : text('common.caseFile')}
         </button>
         <ProjectLinks project={project} variant="project" />
       </footer>

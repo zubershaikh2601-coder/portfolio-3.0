@@ -145,7 +145,7 @@
     max-width: 22ch;
     margin: 0;
     font-size: clamp(2.4rem, 6.5vw, 6.5rem);
-    line-height: 0.86;
+    line-height: 0.96;
     letter-spacing: 0.01em;
     text-transform: uppercase;
     text-wrap: balance;
@@ -270,6 +270,80 @@
   .case-file__image--contain {
     padding: clamp(0.75rem, 2.5vw, 2.25rem);
     object-fit: contain;
+  }
+
+  .case-file__media--video {
+    aspect-ratio: auto;
+    display: grid;
+    place-items: center;
+    min-height: 14rem;
+    max-height: min(62svh, 34rem);
+    background: var(--ink-panel);
+  }
+
+  .case-file__video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: min(62svh, 34rem);
+    object-fit: contain;
+    background: #000;
+  }
+
+  .case-file__reels {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .case-file__reels-label {
+    color: var(--fg-3);
+    font-size: var(--fs-label);
+  }
+
+  .case-file__reel-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .case-file__reel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2.75rem;
+    padding: 0.35rem 0.7rem;
+    border: 2px solid var(--fg);
+    background: transparent;
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition:
+      background-color 0.2s var(--ease-out),
+      border-color 0.2s var(--ease-out),
+      color 0.2s var(--ease-out);
+  }
+
+  .case-file__reel:hover {
+    background: var(--fg);
+    color: var(--bg);
+  }
+
+  .case-file__reel[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .case-file__reel-name {
+    max-width: 28ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .case-file__caption {
@@ -398,6 +472,28 @@
 
     .case-file__title {
       font-size: clamp(2.1rem, 11vw, 3.1rem);
+      line-height: 1;
+    }
+
+    .case-file__reel-list {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .case-file__reel {
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .case-file__reel-name {
+      max-width: none;
+      white-space: normal;
+      text-align: left;
+    }
+
+    .case-file__media--video,
+    .case-file__video {
+      max-height: 55svh;
     }
 
     .case-file__media {

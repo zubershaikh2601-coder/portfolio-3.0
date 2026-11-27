@@ -11,6 +11,37 @@ let viewer: CaseViewer | null = null
 let activeIndex = 0
 let lastTrigger: HTMLElement | null = null
 
+function pauseVideos(scope: ParentNode): void {
+  for (const video of scope.querySelectorAll<HTMLVideoElement>('video'))
+    video.pause()
+}
+
+function selectReel(button: HTMLButtonElement): void {
+  const panel = button.closest<HTMLElement>('[data-case-panel]')
+  const src = button.dataset.caseReel
+  if (!panel || !src)
+    return
+
+  const video = panel.querySelector<HTMLVideoElement>('[data-case-video]')
+  if (!video)
+    return
+
+  const title = button.dataset.caseReelTitle ?? ''
+  video.pause()
+  video.src = src
+  if (title)
+    video.setAttribute('aria-label', title)
+  video.load()
+  void video.play().catch(() => {})
+
+  for (const item of panel.querySelectorAll<HTMLButtonElement>('[data-case-reel]'))
+    item.setAttribute('aria-pressed', String(item === button))
+
+  const caption = panel.querySelector<HTMLElement>('[data-case-caption]')
+  if (caption && title)
+    caption.textContent = title
+}
+
 function paint(index: number, focusTitle: boolean): void {
   if (!viewer)
     return
@@ -19,6 +50,7 @@ function paint(index: number, focusTitle: boolean): void {
   if (panels.length === 0)
     return
 
+  pauseVideos(dialog)
   activeIndex = (index + panels.length) % panels.length
   const active = panels[activeIndex]
   if (!active)
@@ -112,6 +144,12 @@ export function initProjectCase(): void {
       return
     }
 
+    const reelTrigger = target.closest<HTMLButtonElement>('[data-case-reel]')
+    if (reelTrigger) {
+      selectReel(reelTrigger)
+      return
+    }
+
     if (target === dialog)
       close()
   })
@@ -133,6 +171,7 @@ export function initProjectCase(): void {
   })
 
   dialog.addEventListener('close', () => {
+    pauseVideos(dialog)
     document.documentElement.classList.remove('case-open')
     lastTrigger?.focus({ preventScroll: true })
   })
