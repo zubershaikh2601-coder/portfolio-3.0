@@ -64,7 +64,7 @@
     "email": "zubershaikh2601@gmail.com",
     "phone": "7304318268",
     "url": "https://zubershaikh2601-coder.github.io/portfolio-2.0/",
-    "summary": "Skilled Motion Graphic Designer and 3D Artist with expertise in creating dynamic animations and 3D models for videos, games, and advertisements. Adept at combining motion, design, and 3D effects to produce visually engaging content that effectively communicates ideas and stories.",
+    "summary": "Motion Graphic Designer & 3D Artist crafting high-impact animations, 3D visuals, and AI-assisted brand films.",
     "theme": "red",
     "location": {
       "address": "Kopar Khairane",
@@ -117,36 +117,10 @@
           "value": "Technical & Creative"
         }
       ],
-      "traits": [
-        {
-          "text": "Creative motion graphic and 3D artist with a background in Computer Science"
-        },
-        {
-          "text": "Specializes in dynamic animations, 3D design, and visual effects"
-        },
-        {
-          "text": "Combines technical expertise and artistic creativity to deliver engaging digital content"
-        },
-        {
-          "text": "Focused on translating complex concepts into compelling visual stories"
-        }
-      ],
-      "highlights": [
-        {
-          "text": "Experienced in projects ranging from branding and commercials to cinematic visuals"
-        },
-        {
-          "text": "Integrates generative AI video and voice tools into motion production workflows"
-        },
-        {
-          "text": "18 motion, AI, typography, and commercial video reels showcased in portfolio archive"
-        },
-        {
-          "text": "Agency, product tech, and freelance background across five creative roles"
-        }
-      ],
+      "traits": [],
+      "highlights": [],
       "quote": {
-        "text": "Translating complex concepts into compelling visual stories.",
+        "text": "Turning bold ideas into motion that sticks.",
         "values": [
           {
             "label": "Motion"
@@ -170,11 +144,11 @@
       "Shaikh"
     ],
     "role": "Motion Graphic Designer / 3D Artist",
-    "description": "Dynamic animations, 3D visuals, and video edits that turn concepts into compelling stories.",
+    "description": "Motion graphics, 3D visuals, and sharp edits built to stop the scroll.",
     "location": "Navi Mumbai, India",
-    "availability": "Available for motion & 3D projects",
+    "availability": "Open for motion & 3D projects",
     "cta": {
-      "label": "Explore the work",
+      "label": "Watch the reels",
       "href": "#projects"
     },
     "metrics": [
@@ -288,7 +262,7 @@
       "tagline": "Contact sheet",
       "tone": "paper",
       "nav": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "contact",
@@ -308,11 +282,10 @@
       "location": "Mumbai",
       "location_type": "Agency",
       "startDate": "2026-06",
-      "summary": "Creating dynamic animations, motion graphics, visual effects, and AI-assisted video content for digital and brand campaigns.",
+      "summary": "Motion graphics, 3D visuals, and AI-assisted brand films for digital campaigns.",
       "responsibilities": [
-        "Create dynamic animations, motion graphics, and visual effects",
-        "Integrate AI tools to produce more engaging video content",
-        "Edit commercial and social deliverables for agency campaigns"
+        "Animate campaign reels, title sequences, and visual effects",
+        "Integrate generative AI tools into commercial video pipelines"
       ],
       "skills": {
         "After Effects": "simple-icons:adobeaftereffects",
@@ -328,10 +301,10 @@
       "location_type": "Agency",
       "startDate": "2026-01",
       "endDate": "2026-06",
-      "summary": "Produced dynamic animations, motion graphics, and visual effects incorporating AI tools for agency deliverables.",
+      "summary": "Brand motion systems, social reels, and AI-enhanced campaign edits.",
       "responsibilities": [
-        "Create dynamic animations, motion graphics, and visual effects",
-        "Include AI tools in production workflows to make content more engaging"
+        "Designed kinetic typography and motion packages for social-first brands",
+        "Paired ElevenLabs voice synthesis with fast-turnaround editorial cuts"
       ],
       "skills": {
         "After Effects": "simple-icons:adobeaftereffects",
@@ -347,10 +320,10 @@
       "location_type": "Agency",
       "startDate": "2024-11",
       "endDate": "2026-01",
-      "summary": "Delivered dynamic animations, motion graphics, visual effects, and AI-enhanced video content across client projects.",
+      "summary": "3D motion design, VFX compositing, and AI-driven client storytelling.",
       "responsibilities": [
-        "Expertise in creating dynamic animations, motion graphics, and visual effects",
-        "Incorporated AI tools to create more engaging visual content"
+        "Built 3D product visuals and motion graphics across multi-brand campaigns",
+        "Blended Midjourney concept frames with After Effects compositing"
       ],
       "skills": {
         "After Effects": "simple-icons:adobeaftereffects",
@@ -364,10 +337,9 @@
       "position": "Motion Graphic Artist",
       "startDate": "2023-10",
       "endDate": "2024-03",
-      "summary": "Created dynamic animations, motion graphics, and visual effects for wearable technology products and campaigns.",
+      "summary": "Product launch animations and motion graphics for wearable tech.",
       "responsibilities": [
-        "Expertise in creating dynamic animations, motion graphics, and visual effects",
-        "Proficient in Adobe After Effects, Premiere Pro, and other motion design software"
+        "Animated product feature breakdowns and launch teasers in After Effects"
       ],
       "skills": {
         "After Effects": "simple-icons:adobeaftereffects",
@@ -380,10 +352,9 @@
       "location_type": "Freelance",
       "startDate": "2023-03",
       "endDate": "2023-10",
-      "summary": "Produced graphic design and motion graphics applying animation, typography, color theory, and composition.",
+      "summary": "Graphic design, campaign posters, and motion edits for social impact.",
       "responsibilities": [
-        "Worked across Adobe After Effects, Premiere Pro, Photoshop, and Illustrator",
-        "Applied animation, typography, color theory, and composition across deliverables"
+        "Crafted visual identities, typography systems, and animated social reels"
       ],
       "skills": {
         "After Effects": "simple-icons:adobeaftereffects",
@@ -397,12 +368,11 @@
   "projects": [
     {
       "name": "Motion Graphic Animation",
-      "description": "Six commercial and brand motion graphic reels featuring 3D product renders, 2D character animation, and visual effects.",
+      "description": "Six brand reels blending 3D product renders, 2.5D motion, and crisp VFX.",
       "isActive": true,
       "highlights": [
-        "Product-focused 3D and 2.5D motion compositions",
-        "Six vertical motion graphic reels hosted in the portfolio",
-        "Produced with Adobe After Effects, Blender, and Premiere Pro"
+        "3D product & 2.5D motion compositions",
+        "6 vertical reels · After Effects, Blender & Premiere Pro"
       ],
       "videos": [
         {
@@ -437,12 +407,11 @@
     },
     {
       "name": "AI Video Productions",
-      "description": "Generative AI-assisted video productions blending 3D wireframe transitions, surreal visuals, and AI voice pipelines.",
+      "description": "Generative AI brand films merging surreal 3D transitions with AI voice pipelines.",
       "isActive": true,
       "highlights": [
-        "Commercial and concept AI reels powered by generative video tools",
-        "Combines Midjourney, Google Veo, Higgsfield AI, Adobe Firefly, and ElevenLabs",
-        "Composited and finished in After Effects and Premiere Pro"
+        "Built with Google Veo, Midjourney, Higgsfield AI & ElevenLabs",
+        "3 AI reels · Composited in After Effects & Premiere Pro"
       ],
       "videos": [
         {
@@ -465,12 +434,11 @@
     },
     {
       "name": "Kinetic Typography & Motion Posters",
-      "description": "Expressive kinetic typography animations and campaign motion posters built around rhythm, hierarchy, and visual impact.",
+      "description": "High-rhythm kinetic typography and animated posters built for instant visual impact.",
       "isActive": true,
       "highlights": [
-        "Campaign typography reels and animated title compositions",
-        "Built for festive campaigns and product technology callouts",
-        "Crafted with Illustrator, Photoshop, and After Effects"
+        "Festive campaign openers & product tech callouts",
+        "2 reels · Illustrator, Photoshop & After Effects"
       ],
       "videos": [
         {
@@ -489,12 +457,11 @@
     },
     {
       "name": "Talking Head & Narrative Edits",
-      "description": "Animation-driven talking head edits combining pacing, screen callouts, subtitles, and motion overlays for clear storytelling.",
+      "description": "Rhythmic talking-head storytelling elevated with UI callouts and motion overlays.",
       "isActive": true,
       "highlights": [
-        "Animation-based talking head and brand narrative reels",
-        "Integrated UI callouts, captions, and rhythmic pacing",
-        "Edited for social and commercial campaigns in Premiere Pro & After Effects"
+        "Screen callouts, kinetic captions & tight pacing",
+        "2 reels · Premiere Pro & After Effects"
       ],
       "videos": [
         {
@@ -513,12 +480,11 @@
     },
     {
       "name": "Video-Based Commercial Edits",
-      "description": "Atmospheric video-based edits featuring mood lighting, color grading, sound-synced cuts, and campaign storytelling.",
+      "description": "Atmospheric commercial cuts driven by mood lighting, color grading, and sound design.",
       "isActive": true,
       "highlights": [
-        "Mood-driven lighting, grading, and rhythmic editorial pacing",
-        "Commercial deliverables across fitness and beauty campaigns",
-        "Cut, graded, and finished in Premiere Pro and After Effects"
+        "Fitness & beauty campaign deliverables",
+        "3 reels · Graded & finished in Premiere Pro & After Effects"
       ],
       "videos": [
         {
@@ -866,10 +832,10 @@
     "about.facts": "Facts",
     "about.traits": "Traits",
     "about.intro": "A little about me",
-    "about.manifestoFirst": "Concepts in.",
-    "about.manifestoMiddle": "Visual stories",
+    "about.manifestoFirst": "Ideas in.",
+    "about.manifestoMiddle": "Motion",
     "about.manifestoLast": "out.",
-    "about.note": "Computer Science roots. Motion & 3D craft.",
+    "about.note": "CS background. Motion & 3D craft.",
     "about.principle": "Operating principle",
     "about.values": "Values",
     "about.method": "Working method",
@@ -881,8 +847,8 @@
     "about.publications": "Publications",
     "about.requestReference": "Request a reference",
     "experience.roles": "Roles",
-    "experience.intro": "From concepts to final renders",
-    "experience.statement": "Combining motion design, 3D craft, and AI workflows.",
+    "experience.intro": "Selected roles",
+    "experience.statement": "Motion design, 3D craft, and AI pipelines in production.",
     "experience.openRecord": "Open full record",
     "experience.closeRecord": "Close full record",
     "experience.responsibilities": "Responsibilities",
@@ -895,7 +861,7 @@
     "education.intro": "Formal record",
     "education.statementFirst": "Technical roots.",
     "education.statementLast": "Visual expression.",
-    "education.note": "A Computer Science foundation supporting motion, 3D, and VFX.",
+    "education.note": "Computer Science degree backing technical 3D & VFX workflows.",
     "education.certification": "Certification",
     "education.certified": "Certified",
     "education.records": "Records",
@@ -924,8 +890,8 @@
     "skills.skills": "Skills",
     "skills.groups": "Groups",
     "skills.intro": "Working materials",
-    "skills.statement": "Design fundamentals, motion tools, and generative AI workflows.",
-    "skills.note": "Filter by discipline to inspect software, graphic design, and AI tools.",
+    "skills.statement": "Motion, 3D, design, and generative AI.",
+    "skills.note": "Filter by discipline.",
     "skills.filterLabel": "Filter skills by category",
     "skills.all": "All",
     "skills.other": "Other",
@@ -973,7 +939,7 @@
     "contact.selected": "Selected",
     "contact.copyManually": "Copy manually",
     "contact.copyFailed": "Copy failed",
-    "contact.note": "Available for motion graphics, 3D design, video editing, and AI-assisted campaigns. Email or call directly.",
+    "contact.note": "Available for motion graphics, 3D visuals, and commercial edits.",
     "contact.details": "Contact details",
     "contact.seal": "Open to conversation",
     "contact.statusLabel": "Status",
