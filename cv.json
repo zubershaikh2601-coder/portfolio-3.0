@@ -2,7 +2,7 @@
   "$schema": "./cv.schema.json",
   "site": {
     "url": "https://zubershaikh2601-coder.github.io",
-    "base": "/portfolio-2.0/",
+    "base": "/portfolio-3.0/",
     "lang": "en",
     "locale": "en_US",
     "timeZone": "Asia/Kolkata",
