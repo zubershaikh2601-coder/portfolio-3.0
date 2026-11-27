@@ -157,7 +157,7 @@
         "label": "Showcase categories"
       },
       {
-        "value": "05",
+        "value": "06",
         "label": "Agency & studio roles"
       },
       {
@@ -277,11 +277,30 @@
   ],
   "work": [
     {
+      "name": "Dentsu Media Pvt Ltd",
+      "position": "Video Editor & Motion Graphic Artist",
+      "location": "Mumbai",
+      "location_type": "Agency",
+      "startDate": "2026-11",
+      "summary": "Motion graphics, 3D visuals, and AI-assisted campaign films for agency brands.",
+      "responsibilities": [
+        "Design and animate brand reels, kinetic typography, and visual effects",
+        "Produce commercial and social campaign edits with AI-assisted workflows"
+      ],
+      "skills": {
+        "After Effects": "simple-icons:adobeaftereffects",
+        "Premiere Pro": "simple-icons:adobepremierepro",
+        "Blender": "simple-icons:blender",
+        "Google Veo": "simple-icons:google"
+      }
+    },
+    {
       "name": "Kinnect Media Pvt Ltd",
       "position": "Video Editor & Motion Graphic Artist",
       "location": "Mumbai",
       "location_type": "Agency",
       "startDate": "2026-06",
+      "endDate": "2026-11",
       "summary": "Motion graphics, 3D visuals, and AI-assisted brand films for digital campaigns.",
       "responsibilities": [
         "Animate campaign reels, title sequences, and visual effects",
