@@ -77,7 +77,7 @@ const titleSize = Math.min(7.5, 85 / Math.max(project.name.length, 8))
         </ul>
       )}
       <footer class="project__footer">
-        <button class="btn" type="button" data-case-open data-case-index={index} aria-haspopup="dialog" aria-controls="projectCase" aria-label={text('common.caseLabel').replace('{name}', project.name)}>
+        <button class="btn" type="button" data-case-open data-case-index={index} aria-haspopup="dialog" aria-controls="projectCase">
           <Icon
             name={reels.length > 0
               ? 'mdi:play-circle-outline'
@@ -91,6 +91,7 @@ const titleSize = Math.min(7.5, 85 / Math.max(project.name.length, 8))
               ? text('case.reel')
               : text('case.reels')}`
             : text('common.caseFile')}
+          <span class="sr-only">: {project.name}</span>
         </button>
         <ProjectLinks project={project} variant="project" />
       </footer>

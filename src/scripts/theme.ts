@@ -6,6 +6,7 @@ import { uiText } from './ui'
 const DARK_QUERY = '(prefers-color-scheme: dark)'
 const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)'
 let activeTransition: ViewTransition | undefined
+let activeAnimation: Animation | undefined
 
 function readPreference(key: string): string | null {
   try {
@@ -33,9 +34,15 @@ function prefersReducedMotion(): boolean {
   return window.matchMedia(REDUCED_MOTION_QUERY).matches
 }
 
+function stopThemeTransition(): void {
+  activeAnimation?.cancel()
+  activeAnimation = undefined
+  activeTransition?.skipTransition()
+}
+
 function startThemeTransition(apply: () => void): ViewTransition {
   const root = document.documentElement
-  activeTransition?.skipTransition()
+  stopThemeTransition()
   root.dataset.themeTransition = ''
   const transition = document.startViewTransition(apply)
   activeTransition = transition
@@ -43,6 +50,7 @@ function startThemeTransition(apply: () => void): ViewTransition {
     if (activeTransition !== transition)
       return
     delete root.dataset.themeTransition
+    activeAnimation = undefined
     activeTransition = undefined
   }
   void transition.finished.then(cleanup, cleanup)
@@ -66,7 +74,7 @@ function setDark(dark: boolean, animate: boolean, origin?: { x: number, y: numbe
   }
 
   if (!animate || !document.startViewTransition || prefersReducedMotion()) {
-    activeTransition?.skipTransition()
+    stopThemeTransition()
     apply()
     return
   }
@@ -74,7 +82,11 @@ function setDark(dark: boolean, animate: boolean, origin?: { x: number, y: numbe
   const clipPath = revealClip(origin)
   const transition = startThemeTransition(apply)
   void transition.ready.then(() => {
-    root.animate(
+    if (activeTransition !== transition || prefersReducedMotion()) {
+      stopThemeTransition()
+      return
+    }
+    activeAnimation = root.animate(
       {
         clipPath: dark
           ? [...clipPath].reverse()
@@ -100,7 +112,7 @@ function setPalette(theme: ThemeName, animate: boolean, origin?: { x: number, y:
   }
 
   if (!animate || !document.startViewTransition || prefersReducedMotion()) {
-    activeTransition?.skipTransition()
+    stopThemeTransition()
     apply()
     return
   }
@@ -108,7 +120,11 @@ function setPalette(theme: ThemeName, animate: boolean, origin?: { x: number, y:
   const clipPath = revealClip(origin)
   const transition = startThemeTransition(apply)
   void transition.ready.then(() => {
-    root.animate(
+    if (activeTransition !== transition || prefersReducedMotion()) {
+      stopThemeTransition()
+      return
+    }
+    activeAnimation = root.animate(
       {
         clipPath,
       },
@@ -183,11 +199,11 @@ export function initTheme(): void {
 
   window.matchMedia(REDUCED_MOTION_QUERY).addEventListener('change', (event) => {
     if (event.matches)
-      activeTransition?.skipTransition()
+      stopThemeTransition()
   })
 
   window.addEventListener('beforeprint', () => {
-    activeTransition?.skipTransition()
+    stopThemeTransition()
     wasDark = root.classList.contains('dark')
     root.classList.remove('dark')
   })

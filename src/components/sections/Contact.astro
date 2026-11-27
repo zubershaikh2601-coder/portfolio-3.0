@@ -55,7 +55,7 @@ const year = new Date().getFullYear()
       {phone && (
 <div class="contact__direct" data-scroll>
         <span class="meta contact__label">{text('common.phone')}</span>
-        <a class="contact__email" href={`tel:${phone.replace(/[^+\d*#;,]/g, '')}`}>{phone}</a>
+        <a class="contact__phone" href={`tel:${phone.replace(/[^+\d*#;,]/g, '')}`}>{phone}</a>
       </div>
 )}
 

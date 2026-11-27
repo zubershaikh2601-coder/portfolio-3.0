@@ -18,7 +18,8 @@
   padding-top: 1.5rem;
 }
 
-.contact__email {
+.contact__email,
+.contact__phone {
   letter-spacing: -0.035em;
   border-bottom-width: 1px;
 }

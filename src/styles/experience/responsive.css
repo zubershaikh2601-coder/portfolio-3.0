@@ -202,7 +202,8 @@
     letter-spacing: -0.035em;
   }
 
-  .contact__email {
+  .contact__email,
+  .contact__phone {
     font-size: clamp(1rem, 4.8vw, 1.4rem);
   }
 
