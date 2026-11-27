@@ -454,6 +454,8 @@ export function initScrollExperience(): void {
   let readyTimer = 0
   const finish = () => {
     if (ready) {
+      if (!context.navigationTarget)
+        rememberReadingPosition(context)
       refresh(context, true)
       return
     }
